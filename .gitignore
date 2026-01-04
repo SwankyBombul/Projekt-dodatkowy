@@ -1,0 +1,12 @@
+# pliki tymczasowe
+*.log
+*.tmp
+
+# katalogi
+node_modules/
+dist/
+build/
+
+# pliki systemowe
+.DS_Store
+Thumbs.db
